@@ -1,0 +1,73 @@
+:root {
+  /* Fonts */
+  --fnt-basic: "Aeonik";
+  --fnt-headline: "OldschoolGrotesk";
+
+  /* Colors */
+  --cl-orange: #ff6d38;
+  --cl-purple: #7a78ff;
+  --cl-lime: #c7ff69;
+  --cl-white: #fdf9f0;
+  --cl-black: #141414;
+  --cl-dark-gray: #232323;
+  --cl-gray: #444341;
+  --cl-yellow: #ffc412;
+  --cl-green: #00a652;
+  --cl-blue: #478bff;
+  --cl-yellow-300: #ffeeba;
+  --cl-orange-300: #ffcdba;
+  --cl-blue-300: #b9ddfd;
+  --cl-purple-300: #ccf;
+  --cl-purple-100: #e7ebff;
+
+  /* Animation */
+  --n-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --n-in-out: cubic-bezier(0.84, 0, 0.16, 1);
+
+  /* Border radius */
+  --border-rad-sm: 6px;
+  --border-rad-md: 24px;
+  --border-rad-lg: 32px;
+
+  /* Spacing */
+  /* 320 - 2560 */
+  --sp-3xs: clamp(0.25rem, 0.2232rem + 0.1339vw, 0.4375rem);
+  --sp-2xs: clamp(0.5rem, 0.4464rem + 0.2679vw, 0.875rem);
+  --sp-xs: clamp(0.75rem, 0.6696rem + 0.4018vw, 1.3125rem);
+  --sp-s: clamp(1rem, 0.8929rem + 0.5357vw, 1.75rem);
+  --sp-m: clamp(1.25rem, 1.1161rem + 0.6696vw, 2.1875rem);
+  --sp-l: clamp(1.5rem, 1.3393rem + 0.8036vw, 2.625rem);
+  --sp-xl: clamp(2rem, 1.7857rem + 1.0714vw, 3.5rem);
+  --sp-2xl: clamp(4rem, 3.5714rem + 2.1429vw, 7rem);
+  --sp-3xl: clamp(6rem, 5.3571rem + 3.2143vw, 10.5rem);
+
+  /* Font size */
+  /* 320 - 2560 */
+  /* --fs--1: clamp(0.875rem, 0.7679rem + 0.5357vw, 1.625rem);
+  --fs-0: clamp(1rem, 0.8929rem + 0.5357vw, 1.75rem);
+  --fs-2: clamp(1.75rem, 1.3214rem + 1.8vh, 4.75rem);
+  --fs-3: clamp(1.75rem, -0.5714rem + 7vh, 5rem);
+  --fs-4: clamp(2.625rem, 0.8636rem + 8.8068vw, 6.5rem);
+  --fsz-5: 100px;
+
+  @media (width >= 48rem) and (orientation: portrait) {
+    --fs-2: clamp(1.75rem, 1.3214rem + 2.2vh, 4.75rem);
+  }
+
+  @media (orientation: landscape) {
+    --fs-2: clamp(1.75rem, 1.3214rem + 2.1429vw, 4.75rem);
+  }
+
+  @media (width >= 64rem) and (orientation: landscape) {
+    --fs-3: clamp(3.5rem, -0.8333rem + 6.7708vw, 10rem);
+    --fs-4: clamp(6.5rem, 3.8333rem + 4.1667vw, 10.5rem);
+  } */
+
+  --fs--1: 14px;
+  --fs-0: 16px;
+  --fs-1: 24px;
+  --fs-2: 40px;
+  --fs-3: 90px;
+  --fs-4: 104px;
+  --fs-5: 120px;
+}

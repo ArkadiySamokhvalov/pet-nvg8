@@ -17,7 +17,13 @@ export default defineConfig({
     AutoImport({
       dts: true,
       dirs: ["./src/composables"],
-      imports: ["vue"],
+      imports: [
+        "vue",
+        {
+          "@vueuse/core": ["useWindowSize"],
+          uuid: ["v4"],
+        },
+      ],
     }),
   ],
   resolve: {
